@@ -1,0 +1,10 @@
+C:\Users\x\Desktop\2025-2026\2.Dönem\nesne\01-erkan\hafta14_13.05.26_uyg2\hafta14_13.05.26_uyg2\bin\Debug\hafta14_13.05.26_uyg2.exe.config
+C:\Users\x\Desktop\2025-2026\2.Dönem\nesne\01-erkan\hafta14_13.05.26_uyg2\hafta14_13.05.26_uyg2\bin\Debug\hafta14_13.05.26_uyg2.exe
+C:\Users\x\Desktop\2025-2026\2.Dönem\nesne\01-erkan\hafta14_13.05.26_uyg2\hafta14_13.05.26_uyg2\bin\Debug\hafta14_13.05.26_uyg2.pdb
+C:\Users\x\Desktop\2025-2026\2.Dönem\nesne\01-erkan\hafta14_13.05.26_uyg2\hafta14_13.05.26_uyg2\obj\Debug\hafta14_13.05.26_uyg2.csproj.AssemblyReference.cache
+C:\Users\x\Desktop\2025-2026\2.Dönem\nesne\01-erkan\hafta14_13.05.26_uyg2\hafta14_13.05.26_uyg2\obj\Debug\hafta14_13._05._26_uyg2.Form1.resources
+C:\Users\x\Desktop\2025-2026\2.Dönem\nesne\01-erkan\hafta14_13.05.26_uyg2\hafta14_13.05.26_uyg2\obj\Debug\hafta14_13._05._26_uyg2.Properties.Resources.resources
+C:\Users\x\Desktop\2025-2026\2.Dönem\nesne\01-erkan\hafta14_13.05.26_uyg2\hafta14_13.05.26_uyg2\obj\Debug\hafta14_13.05.26_uyg2.csproj.GenerateResource.cache
+C:\Users\x\Desktop\2025-2026\2.Dönem\nesne\01-erkan\hafta14_13.05.26_uyg2\hafta14_13.05.26_uyg2\obj\Debug\hafta14_13.05.26_uyg2.csproj.CoreCompileInputs.cache
+C:\Users\x\Desktop\2025-2026\2.Dönem\nesne\01-erkan\hafta14_13.05.26_uyg2\hafta14_13.05.26_uyg2\obj\Debug\hafta14_13.05.26_uyg2.exe
+C:\Users\x\Desktop\2025-2026\2.Dönem\nesne\01-erkan\hafta14_13.05.26_uyg2\hafta14_13.05.26_uyg2\obj\Debug\hafta14_13.05.26_uyg2.pdb
